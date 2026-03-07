@@ -22,11 +22,12 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultHandlers.print;
 
 import org.springframework.security.test.context.support.WithMockUser;
+import org.springframework.boot.test.context.SpringBootTest;
 
 
 @SpringBootTest
 @AutoConfigureMockMvc
-// @ActiveProfiles("mockMvc")
+// @ActiveProfiles("mockMvc") 
 public class MockMvcTests {
 
     @Autowired
@@ -37,10 +38,10 @@ public class MockMvcTests {
        
     }
 
-    @Test
     // @WithMockUser(username = "admin2", password = "admin", roles = "ADMIN")
     // @WithMockUser(username = "admin2", roles = {"ADMIN"})
     @WithMockUser
+    @Test
     void testGetProduct() throws Exception {
         mockMvc
         .perform(get("/api/v1/products/510a0d7e-8e83-4193-b483-e27e09ddc34d"))
@@ -53,7 +54,6 @@ public class MockMvcTests {
         .andExpect(jsonPath("$.description").value("book for Gurus"))
         ;
     }
-
 }
 
  

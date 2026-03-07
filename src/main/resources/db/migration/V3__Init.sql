@@ -2,7 +2,7 @@
 -- DROP TABLE carts IF EXISTS;
 -- DROP TABLE cartitems IF EXISTS;
 -- DROP TABLE orders IF EXISTS;
--- DROP TABLE orderitems IF EXISTS; 
+-- DROP TABLE orderitems IF EXISTS;  
 
 CREATE TABLE customers (
     id uuid NOT NULL DEFAULT random_uuid(),

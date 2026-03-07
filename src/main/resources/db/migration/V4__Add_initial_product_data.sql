@@ -8,7 +8,7 @@ VALUES
     ('e80d3c15-4b7b-4fed-9e24-3d219d882e50', 'papa@gmx.de', 'admin', 'admin', 'ROLE_ADMIN', 'Marx MuterStr.5', '2341');
 
 
-INSERT INTO
+INSERT INTO 
     carts (id, created_at, user_id)
 VALUES
     ('6d62d909-f957-430e-8689-b5129c0bb75e', '2025-12-31 10:00:56', '3395a43e-2d88-40de-b95f-e00e1502085b'),

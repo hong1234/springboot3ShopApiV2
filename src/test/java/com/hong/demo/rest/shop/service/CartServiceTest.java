@@ -50,7 +50,7 @@ public class CartServiceTest {
     void setup() {
         
         customer = CustomerEntity.builder().id(UUID.fromString("3395a42e-2d88-40de-b95f-e00e1502085b"))
-        .email("test@gmail.com").username("test").password("test").address("test").phone("1234").build();
+        .email("hong@gmail.com").username("hong").password("hong1234").authority("ROLE_USER").address("address1").phone("123").build();
 
         CategoryEntity category = CategoryEntity.builder()
         .id(UUID.fromString("a1b9b31d-e73c-4112-af7c-b68530f38222"))
@@ -126,60 +126,5 @@ public class CartServiceTest {
             System.out.println(e.getMessage());
         }
     }
-
-    // @Test
-    // void addNewCartItem() {
-    //     when(customerRepository.findById(UUID.fromString("3395a42e-2d88-40de-b95f-e00e1502085b"))).thenReturn(Optional.of(customer));
-    //     when(productRepository.findById(UUID.fromString("892422cd-0835-479e-84de-9265d3f2dc6a"))).thenReturn(Optional.of(newProduct));
-    //     when(cartRepository.save(any(CartEntity.class))).thenReturn(cart);
-
-    //     CartItemDTO dto = new CartItemDTO();
-    //     dto.setProductId("892422cd-0835-479e-84de-9265d3f2dc6a");
-    //     dto.setModus("add");
-
-    //     try {
-    //         Cart cartNow = cartService.addItem("3395a42e-2d88-40de-b95f-e00e1502085b", dto);
-    //         CartItem item = cartNow.items().get(1);
-    //         assertEquals("JavaScript for Beginner", item.title(), "title should match");
-    //         assertEquals(1, item.qty(), "qty should match");
-    //     } catch (Exception e) {
-    //         System.out.println(e.getMessage());
-    //     }
-    // }
-
-    // @Test
-    // void addOneCartItem() {
-    //     when(customerRepository.findById(UUID.fromString("3395a42e-2d88-40de-b95f-e00e1502085b"))).thenReturn(Optional.of(customer));
-    //     when(cartRepository.save(any(CartEntity.class))).thenReturn(cart);
-
-    //     CartItemDTO dto = new CartItemDTO();
-    //     dto.setProductId("ca3d3d42-9379-4ba4-bf3e-a09ec3efbabe");
-    //     dto.setModus("add");
-
-    //     try {
-    //         Cart cartNow = cartService.addItem("3395a42e-2d88-40de-b95f-e00e1502085b", dto);
-    //         assertEquals(2, cartNow.items().get(0).qty(), "qty should match");
-    //     } catch (Exception e) {
-    //         System.out.println(e.getMessage());
-    //     }
-    // }
-
-    // @Test
-    // void removeOneCartItem() {
-    //     when(customerRepository.findById(UUID.fromString("3395a42e-2d88-40de-b95f-e00e1502085b"))).thenReturn(Optional.of(customer));
-    //     when(cartRepository.save(any(CartEntity.class))).thenReturn(cart);
-
-    //     CartItemDTO dto = new CartItemDTO();
-    //     dto.setProductId("ca3d3d42-9379-4ba4-bf3e-a09ec3efbabe");
-    //     dto.setModus("remove");
-
-    //     try {
-    //         Cart cartNow = cartService.removeItem("3395a42e-2d88-40de-b95f-e00e1502085b", dto);
-    //         assertEquals(1, cartNow.items().get(0).qty(), "qty should match");
-    //     } catch (Exception e) {
-    //         System.out.println(e.getMessage());
-    //     }
-
-    // }
 
 }

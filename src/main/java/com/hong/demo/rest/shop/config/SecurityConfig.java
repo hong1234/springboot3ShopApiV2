@@ -20,6 +20,9 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.crypto.password.NoOpPasswordEncoder;
 import com.hong.demo.rest.shop.repository.CustomerRepository;
 
+import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
+
 
 @Configuration
 public class SecurityConfig {
@@ -47,6 +50,11 @@ public class SecurityConfig {
         .httpBasic(Customizer.withDefaults());
         return http.build();
     }
+
+    // @Bean
+    // public AuthenticationManager authenticationManager(AuthenticationConfiguration authConfig) throws Exception {
+    //     return authConfig.getAuthenticationManager();
+    // }
 
     @Bean
     PasswordEncoder passwordEncoder() {

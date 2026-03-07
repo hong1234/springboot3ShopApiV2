@@ -21,7 +21,6 @@ import org.springframework.security.core.userdetails.UserDetails;
 @Entity
 @Table(name = "customers")
 public class CustomerEntity {
-    
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
